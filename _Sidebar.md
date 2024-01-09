@@ -125,7 +125,7 @@
 * [[박세영] Android의 Data Binding: DataBindingUtil vs Binding.inflate](https://github.com/sey2/H6-CaArt/wiki/1week_AOS_tech_post_1)
 * [[박세영] DI, Hilt 뽀개기](https://github.com/sey2/H6-CaArt/wiki/2week_AOS_tech_post_3)
 * [[박세영] Retrofit 도입기](https://github.com/sey2/H6-CaArt/wiki/3week_AOS_tech_post_4)
-* [[박세영] 360도 Spin Image Touble Shooting](https://github.com/sey2/H6-CaArt/wiki/4week_AOS_tech_post_5)
+* [[박세영] 360도 Spin Image Touble Shooting](https://pangseyoung.tistory.com/entry/Android-Image-Preloading-Trouble-Shooting)
 * [[김유빈] 커스텀 다이얼로그 구현](https://github.com/sey2/H6-CaArt/wiki/1week_AOS_tech_post_2)
 
 <br>
